@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Purchase Order"
+  },
+  "ui5AppDetails": {
+    "appId": "zpurord"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2024B48352EFD77908E63DED0F5F48FF4A5AC643_TM",
+    "semanticObject": "PO",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2024B48352EFD77908E63DED0F5F48FF4A5AC643_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Purchase Order",
+        "icon": "sap-icon://print"
+      }
+    }
+  ]
+}

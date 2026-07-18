@@ -1,0 +1,14 @@
+managed implementation in class zbp_i_gst_jsdn_off unique;
+strict ( 2 );
+
+define behavior for ZI_GST_JSDN_OFF //alias <alias_name>
+persistent table ztb_gst_jsdn_off
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly : update ) Plant;
+}

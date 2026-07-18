@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Purchase Order'
+define service ZSD_PUR_ORDER {
+  expose ZC_PUR_ORDER;
+}

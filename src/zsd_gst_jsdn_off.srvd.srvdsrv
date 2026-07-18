@@ -1,0 +1,4 @@
+@EndUserText.label: 'SD for GST Jsdn Off'
+define service ZSD_GST_JSDN_OFF {
+  expose ZI_GST_JSDN_OFF;
+}

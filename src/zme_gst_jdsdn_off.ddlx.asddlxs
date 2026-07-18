@@ -1,0 +1,51 @@
+@Metadata.layer: #CORE
+@UI.headerInfo:{
+    typeName: 'GST Jurisdictional Office',
+    typeNamePlural: 'GST Jurisdictional Office',
+    title:{ type: #STANDARD, value: 'Plant' } }
+annotate entity ZI_GST_JSDN_OFF with
+{
+
+  @UI.facet: [{ id : 'Plant',
+      purpose: #STANDARD,
+      type: #IDENTIFICATION_REFERENCE,
+      label: 'GST Jurisdictional Office Details',
+      position: 10 }]
+
+  @UI.lineItem:       [{ position: 10, label: 'Plant' }]
+  @UI.identification: [{ position: 10, label: 'Plant' }]
+  @UI.selectionField: [{ position: 10 }]
+
+  Plant;
+
+  @UI.lineItem:       [{ position: 20, label: 'GST No' }]
+  @UI.identification: [{ position: 20, label: 'GST No' }]
+  @UI.selectionField: [{ position: 20 }]
+  @EndUserText.label: 'GST No'
+  Gstno;
+
+  @UI.lineItem:       [{ position: 30, label: 'Zone' }]
+  @UI.identification: [{ position: 30, label: 'Zone' }]
+  Statezone;
+
+  @UI.lineItem:       [{ position: 40, label: 'Commissionerate' }]
+  @UI.identification: [{ position: 40, label: 'Commissionerate' }]
+  Commissionerate;
+
+  @UI.lineItem:       [{ position: 50, label: 'Division' }]
+  @UI.identification: [{ position: 50, label: 'Division' }]
+  Division;
+
+  @UI.lineItem:       [{ position: 60, label: 'Range' }]
+  @UI.identification: [{ position: 60, label: 'Range' }]
+  Range;
+
+  @UI.lineItem:       [{ position: 70, label: 'Charge' }]
+  @UI.identification: [{ position: 70, label: 'Charge' }]
+  Charge;
+
+  @UI.lineItem:       [{ position: 80, label: 'Principal Place Of Business' }]
+  @UI.identification: [{ position: 80, label: 'Principal Place Of Business' }]
+  Ppob;
+
+}

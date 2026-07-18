@@ -1,0 +1,19 @@
+managed implementation in class zbp_i_pur_order unique;
+strict ( 2 );
+
+define behavior for ZI_PUR_ORDER alias ZI_PUR_ORDER_doc
+with unmanaged save
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  action ( features : instance ) ZPRINT result [1] $self;
+  update;
+
+  mapping for ztb_po
+    {
+      PurchaseOrder     = purchaseorder;
+      PurchaseOrderDate = purchaseorderdate;
+      base64_3          = base64_3;
+    }
+}
